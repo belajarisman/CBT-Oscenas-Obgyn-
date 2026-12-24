@@ -15,7 +15,7 @@ Situs ini statis dan terpisah dari situs CBT. `index.html` juga bisa dibuka lang
 
 ## Memperbarui
 
-Unggah `index.html` dan `sw.js` yang baru ke repo yang sama. Bila mengubah `index.html` sendiri, naikkan angka `osce-obgin-v3` di `sw.js`, misalnya menjadi `v4`.
+Unggah `index.html` dan `sw.js` yang baru ke repo yang sama. Bila mengubah `index.html` sendiri, naikkan angka `osce-obgin-v4` di `sw.js`, misalnya menjadi `v5`.
 
 ## Yang perlu diketahui
 
